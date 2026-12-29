@@ -88,6 +88,7 @@ const DEVELOPMENT: PageLink[] = [
     { text: 'Plugins', link: '/development/plugins' },
     { text: 'Custom Rules', link: '/development/custom-rules' },
     { text: 'Documentation', link: '/development/documentation' },
+    { text: 'Indentation Cookbook', link: '/development/indentation-cookbook' },
     { text: 'Using Git', link: '/development/git' },
 ]
 
